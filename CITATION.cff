@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use GeoPhy-BEV code, pretrained weights, or the curated reproducibility evaluation subset, please cite our Information Fusion paper."
+type: software
+title: "GeoPhy-BEV: Reliability-Gated Multi-Sensor BEV Fusion and LiDAR-Gated Day-to-Night Distillation for Self-Supervised Off-Road Traversability"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - family-names: Guo
+    given-names: Zhou
+    affiliation: "College of Information and Electrical Engineering, China Agricultural University"
+  - family-names: Zhai
+    given-names: Weixin
+    affiliation: "College of Information and Electrical Engineering, China Agricultural University"
+repository-code: "https://github.com/kakushuu/GeoPhy-BEV"
+url: "https://github.com/kakushuu/GeoPhy-BEV/releases/tag/v1.0.0"
+license: MIT
+keywords:
+  - bird's-eye-view perception
+  - multimodal information fusion
+  - self-supervised off-road traversability
+  - day-to-night distillation
+  - positive-unlabeled learning
+  - uncertainty quantification
+  - agricultural robotics

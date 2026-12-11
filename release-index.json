@@ -1,0 +1,139 @@
+{
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/kakushuu/GeoPhy-BEV",
+  "archives": [
+    {
+      "name": "geophy-bev-checkpoints-v1.0.0.tar.gz",
+      "description": "All 13 pre-registered GeoPhy-BEV (3 seeds), Stage-1 (3 seeds), baselines, and ablation PyTorch checkpoints (.pt) with exact SHA-256 registry.",
+      "size_bytes": 328691773,
+      "size_mib": 313.46,
+      "sha256": "0f23525b3a858d4ce590dfe64b4c09b90944ceffe7cb3ac2c7bd66072015d8de"
+    },
+    {
+      "name": "geophy-bev-repro-eval-v1.0.0.tar.gz",
+      "description": "Anonymized geographically blind evaluation reproducibility subset (81 frames: 27 Val-Day + 54 Val-Night) including LiDAR BEVs, ground-plane calibration, GT masks, RGB images, and fp16 DINOv2 ViT-B/14 features.",
+      "size_bytes": 165327602,
+      "size_mib": 157.67,
+      "sha256": "a71556f7f150cf1c8fe900e8f7940cc7f45e6c2eb77cc5d77319594eb1c987ad"
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "b5_stage2_full_s2026",
+      "file": "checkpoints/b5_stage2_full_s2026.pt",
+      "variant": "b5_stage2_full",
+      "description": "GeoPhy-BEV Full (Stage-2, seed 2026)",
+      "size_bytes": 27715384,
+      "sha256": "2769c4e4dcfaa0fd76e9e628103438899da40f15d44d07f96a4c3527eccd8b31",
+      "sha256_preregistered_prefix16": "2769c4e4dcfaa0fd"
+    },
+    {
+      "id": "b5_stage2_full_s2027",
+      "file": "checkpoints/b5_stage2_full_s2027.pt",
+      "variant": "b5_stage2_full",
+      "description": "GeoPhy-BEV Full (Stage-2, seed 2027)",
+      "size_bytes": 27715384,
+      "sha256": "befcb0db23e01ee125e0f37a20a8a264b0439f06c6767c741edd5f10924e0c62",
+      "sha256_preregistered_prefix16": "befcb0db23e01ee1"
+    },
+    {
+      "id": "b5_stage2_full_s2028",
+      "file": "checkpoints/b5_stage2_full_s2028.pt",
+      "variant": "b5_stage2_full",
+      "description": "GeoPhy-BEV Full (Stage-2, seed 2028)",
+      "size_bytes": 27715384,
+      "sha256": "522b0cc485dfe7cb4e43accb462e28892623064ee79a0b572d0869a6d779ed87",
+      "sha256_preregistered_prefix16": "522b0cc485dfe7cb"
+    },
+    {
+      "id": "b4_nodistill_s2026",
+      "file": "checkpoints/b4_nodistill_s2026.pt",
+      "variant": "b4_ours_no_distill",
+      "description": "Stage-1 Undistilled Fusion (seed 2026)",
+      "size_bytes": 27715384,
+      "sha256": "ab68fcae9aee4af2f339193f35c9ec5736c529959e41ccb08bc5394739e694e9",
+      "sha256_preregistered_prefix16": "ab68fcae9aee4af2"
+    },
+    {
+      "id": "b4_nodistill_s2027",
+      "file": "checkpoints/b4_nodistill_s2027.pt",
+      "variant": "b4_ours_no_distill",
+      "description": "Stage-1 Undistilled Fusion (seed 2027)",
+      "size_bytes": 27715384,
+      "sha256": "7c8064f702aaddf43b673d751a6da12a2822f7c5592c150f9f8e42f9e6e74fa7",
+      "sha256_preregistered_prefix16": "7c8064f702aaddf4"
+    },
+    {
+      "id": "b4_nodistill_s2028",
+      "file": "checkpoints/b4_nodistill_s2028.pt",
+      "variant": "b4_ours_no_distill",
+      "description": "Stage-1 Undistilled Fusion (seed 2028)",
+      "size_bytes": 27715384,
+      "sha256": "66095af6199ba5cda1d849770e4fb69cb6a5aca81ed16ca7a6876c73f7a3bc0c",
+      "sha256_preregistered_prefix16": "66095af6199ba5cd"
+    },
+    {
+      "id": "b1_rgb_wvn_s2026",
+      "file": "checkpoints/b1_rgb_wvn_s2026.pt",
+      "variant": "b1_rgb_wvn",
+      "description": "RGB-Only WVN-Style BEV (seed 2026)",
+      "size_bytes": 26797077,
+      "sha256": "f58db6ea49e8cc799d9adca5420be5cd78a8b20019618b259e5837af20baaa89",
+      "sha256_preregistered_prefix16": "f58db6ea49e8cc79"
+    },
+    {
+      "id": "b1_rgb_wvn_s2027",
+      "file": "checkpoints/b1_rgb_wvn_s2027.pt",
+      "variant": "b1_rgb_wvn",
+      "description": "RGB-Only WVN-Style BEV (seed 2027)",
+      "size_bytes": 26797077,
+      "sha256": "ea3ae0245b296fa26bdc11144b3d3a79c4e35b170c799caffa967e31ff559c4a",
+      "sha256_preregistered_prefix16": "ea3ae0245b296fa2"
+    },
+    {
+      "id": "b1_rgb_wvn_s2028",
+      "file": "checkpoints/b1_rgb_wvn_s2028.pt",
+      "variant": "b1_rgb_wvn",
+      "description": "RGB-Only WVN-Style BEV (seed 2028)",
+      "size_bytes": 26797077,
+      "sha256": "8d8dc0d9dbec96d3e16c62c2e152240e39c44c0ca449c6d59447caa60b45f87b",
+      "sha256_preregistered_prefix16": "8d8dc0d9dbec96d3"
+    },
+    {
+      "id": "b2_lidar_pu_s2026",
+      "file": "checkpoints/b2_lidar_pu_s2026.pt",
+      "variant": "b2_lidar_pu",
+      "description": "LiDAR-Only PU Baseline (seed 2026)",
+      "size_bytes": 26703811,
+      "sha256": "f74bd227a6fc38a500165283ff5b999bbaf972a25760185f0680748c26f9b729",
+      "sha256_preregistered_prefix16": "f74bd227a6fc38a5"
+    },
+    {
+      "id": "b3_hdif_raw_s2026",
+      "file": "checkpoints/b3_hdif_raw_s2026.pt",
+      "variant": "b3_hdif_raw",
+      "description": "HDIF Raw Full-Band Baseline (seed 2026)",
+      "size_bytes": 27715384,
+      "sha256": "46545fab9ec7889f630cff4139113e955b36026c0606cac54c704dbcecfb05fa",
+      "sha256_preregistered_prefix16": "46545fab9ec7889f"
+    },
+    {
+      "id": "b5_stage2_no_mstatic_s2026",
+      "file": "checkpoints/b5_stage2_no_mstatic_s2026.pt",
+      "variant": "b5_stage2_no_mstatic",
+      "description": "Ablation: Stage-2 w/o M_static (seed 2026)",
+      "size_bytes": 27715384,
+      "sha256": "03ac7d361da4ba8b7d7e090253b475d10ce40cdb27273398658e174baa45fb9e",
+      "sha256_preregistered_prefix16": "03ac7d361da4ba8b"
+    },
+    {
+      "id": "b5_scratch_full_s2026",
+      "file": "checkpoints/b5_scratch_full_s2026.pt",
+      "variant": "b5_ours_full",
+      "description": "Ablation: Cold-Start Distillation (seed 2026)",
+      "size_bytes": 27715384,
+      "sha256": "8caea5890c15b7056a2f083d0545442293a213c5173f79de440854162ba2a408",
+      "sha256_preregistered_prefix16": "8caea5890c15b705"
+    }
+  ]
+}
