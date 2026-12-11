@@ -32,8 +32,20 @@
 3. **热启动激光雷达门控昼夜跨时段蒸馏**：通过 $\mathrm{SE}(2)$ 变换与因果 3D 静态一致性门控 $M_{\text{static}}$ 阻断 5.2%–8.6% 跨时段动态变化区域，安全迁移日间远场语义而不破坏稀疏物理粗糙度。
 
 <div align="center">
-<img src="assets/fig1_architecture.png" alt="GeoPhy-BEV 整体模型架构" width="96%">
+<img src="assets/fig1_architecture.png" alt="GeoPhy-BEV 整体模型架构（含可训练🔥与冻结❄️模块标注）" width="96%">
 </div>
+
+<details>
+<summary><b>点击展开详细模型结构图（Fig. 2 范式对比 · Fig. 3 双高程可靠性融合 · Fig. 4 激光雷达门控昼夜蒸馏与物理 nnPU）</b></summary>
+<br>
+<div align="center">
+<img src="assets/fig2_paradigm_comparison.png" alt="Fig. 2：自监督越野 BEV 融合与蒸馏范式对比（WVN、WayFAST/BEVFusion-SS、BEVDistill/UniDistill 与 GeoPhy-BEV）" width="94%">
+<br><br>
+<img src="assets/fig3_module1_fusion.png" alt="Fig. 3：激光雷达锚定双高程 VFM 提升与空间可靠性门控融合模块" width="94%">
+<br><br>
+<img src="assets/fig4_module2_d2n_nnpu.png" alt="Fig. 4：激光雷达静态门控昼夜蒸馏与速度解耦 IMU 物理 / 有界 Sigmoid nnPU 模块" width="94%">
+</div>
+</details>
 
 ---
 

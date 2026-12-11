@@ -34,16 +34,18 @@ Unstructured off-road and agricultural navigation exposes asymmetric, multi-sens
 3. **Warm-Start LiDAR-Gated Day-to-Night Distillation**: Transfers daytime teacher knowledge into revisited nighttime corridors via $\mathrm{SE}(2)$ warping and a causal 3D static-consistency gate ($M_{\text{static}} = \Omega_{\text{ov}} \land \neg \mathcal{B}_{\text{dyn}}$), rejecting 5.2%–8.6% dynamically altered cells while preserving sparse trackside inertial physics.
 
 <div align="center">
-<img src="assets/fig1_architecture.png" alt="GeoPhy-BEV end-to-end architecture with dual-elevation lifting and LiDAR M_static filter" width="96%">
+<img src="assets/fig1_architecture.png" alt="GeoPhy-BEV end-to-end architecture with trainable/frozen modules, dual-elevation lifting, and LiDAR M_static filter" width="96%">
 </div>
 
 <details>
-<summary><b>Click to view detailed module architectures (Module 1: Dual-Elevation Fusion · Module 2: LiDAR-Gated D2N & Physics-nnPU)</b></summary>
+<summary><b>Click to view detailed architecture diagrams (Fig. 2: Paradigm Comparison · Fig. 3: Dual-Elevation Fusion · Fig. 4: LiDAR-Gated D2N & Physics-nnPU)</b></summary>
 <br>
 <div align="center">
-<img src="assets/fig2_module1_fusion.png" alt="Module 1: LiDAR-anchored dual-elevation VFM lifting and spatial reliability-gated BEV fusion" width="94%">
+<img src="assets/fig2_paradigm_comparison.png" alt="Fig. 2: Comparative architectural analysis of self-supervised off-road BEV fusion and distillation paradigms (WVN, WayFAST/BEVFusion-SS, BEVDistill/UniDistill, and GeoPhy-BEV)" width="94%">
 <br><br>
-<img src="assets/fig3_module2_d2n_nnpu.png" alt="Module 2: LiDAR-gated day-to-night distillation and speed-decoupled IMU physics with bounded-sigmoid nnPU" width="94%">
+<img src="assets/fig3_module1_fusion.png" alt="Fig. 3: LiDAR-anchored dual-elevation VFM lifting and spatial reliability-gated BEV fusion" width="94%">
+<br><br>
+<img src="assets/fig4_module2_d2n_nnpu.png" alt="Fig. 4: LiDAR-gated day-to-night distillation and speed-decoupled IMU physics with bounded-sigmoid nnPU" width="94%">
 </div>
 </details>
 
@@ -163,7 +165,7 @@ python3 examples/quickstart_inference.py \
 
 ```text
 GeoPhy-BEV/
-├── assets/                          # Graphical Abstract & Figs. 1–3 architecture visuals
+├── assets/                          # Graphical Abstract & Figs. 1–4 architecture visuals
 ├── src/
 │   ├── geometry/pose_graph.py       # Rigid mounting transforms & quaternion utilities
 │   └── traversability/
